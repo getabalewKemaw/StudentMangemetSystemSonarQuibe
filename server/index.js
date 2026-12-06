@@ -15,13 +15,24 @@ const authMiddleware = require("./middleware/auth");
 const authorizeRoles = require("./middleware/roleMiddleware");
 
 const app = express();
+app.disable("x-powered-by");
 
 
 // =====================================================
 // Middleware
 // =====================================================
 
-app.use(cors());
+const allowedOrigins = (process.env.CLIENT_URL || "http://localhost:3000")
+    .split(",")
+    .map((origin) => origin.trim())
+    .filter(Boolean);
+
+app.use(
+    cors({
+        origin: allowedOrigins,
+        credentials: true
+    })
+);
 app.use(express.json());
 
 

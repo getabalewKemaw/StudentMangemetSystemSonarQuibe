@@ -3,4 +3,7 @@ const arg = process.argv[2] || 'password123';
 (async ()=>{
   const h = await bcrypt.hash(arg, 10);
   console.log('hash:', h);
-})();
+})().catch((err) => {
+  console.error(err);
+  process.exit(1);
+});

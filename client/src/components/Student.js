@@ -44,7 +44,7 @@ const Student = ({ user }) => {
       }
     };
 
-    fetchData();
+    void fetchData();
   }, [user]);
 
   // 🕓 Loading state

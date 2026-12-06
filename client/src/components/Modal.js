@@ -10,10 +10,27 @@ export default function Modal({ title, subtitle, onClose, children, wide }) {
     }, [onClose]);
 
     return (
-        <div className="modal-overlay" onClick={onClose}>
+        <div
+            className="modal-overlay"
+            role="button"
+            tabIndex={0}
+            aria-label="Close modal"
+            onClick={(e) => {
+                if (e.target === e.currentTarget) onClose();
+            }}
+            onKeyDown={(e) => {
+                if (
+                    e.target === e.currentTarget &&
+                    (e.key === "Enter" || e.key === " ")
+                ) {
+                    onClose();
+                }
+            }}
+        >
             <div
                 className={`modal-panel ${wide ? "modal-panel-wide" : ""}`}
-                onClick={(e) => e.stopPropagation()}
+                role="dialog"
+                aria-modal="true"
             >
                 <div className="modal-header">
                     <div>

@@ -1,0 +1,1641 @@
+{
+    "total": 34,
+    "p": 1,
+    "ps": 500,
+    "paging": {
+        "pageIndex": 1,
+        "pageSize": 500,
+        "total": 34
+    },
+    "effortTotal": 410,
+    "issues": [
+        {
+            "key": "697f8c55-b055-455b-9674-fd030361a9cc",
+            "rule": "javascript:S6848",
+            "severity": "MAJOR",
+            "component": "Student-Management-System:client/src/components/Modal.js",
+            "project": "Student-Management-System",
+            "line": 13,
+            "hash": "8fd133b116d13a5951eae512badf59b9",
+            "textRange": {
+                "startLine": 13,
+                "endLine": 13,
+                "startOffset": 8,
+                "endOffset": 57
+            },
+            "flows": [],
+            "status": "OPEN",
+            "message": "Avoid non-native interactive elements. If using native HTML is not possible, add an appropriate role and support for tabbing, mouse, keyboard, and touch inputs to an interactive content element.",
+            "effort": "5min",
+            "debt": "5min",
+            "author": "getabalewkemaw@gmail.com",
+            "tags": [
+                "accessibility",
+                "react"
+            ],
+            "creationDate": "2026-12-06T05:45:46+0000",
+            "updateDate": "2026-12-06T06:37:27+0000",
+            "type": "CODE_SMELL",
+            "scope": "MAIN",
+            "quickFixAvailable": false,
+            "messageFormattings": [],
+            "codeVariants": [],
+            "cleanCodeAttribute": "CONVENTIONAL",
+            "cleanCodeAttributeCategory": "CONSISTENT",
+            "impacts": [
+                {
+                    "softwareQuality": "MAINTAINABILITY",
+                    "severity": "LOW"
+                },
+                {
+                    "softwareQuality": "RELIABILITY",
+                    "severity": "MEDIUM"
+                }
+            ],
+            "issueStatus": "OPEN",
+            "prioritizedRule": false,
+            "fromSonarQubeUpdate": false,
+            "internalTags": [],
+            "linkedTicketStatus": "NOT_LINKED"
+        },
+        {
+            "key": "8ab09a2b-547f-4e05-a7a0-c7cee4e29de6",
+            "rule": "javascript:S6848",
+            "severity": "MAJOR",
+            "component": "Student-Management-System:client/src/components/Modal.js",
+            "project": "Student-Management-System",
+            "line": 14,
+            "hash": "d90c26198ff23a5c54f81269ceed5c01",
+            "textRange": {
+                "startLine": 14,
+                "endLine": 17,
+                "startOffset": 12,
+                "endOffset": 13
+            },
+            "flows": [],
+            "status": "OPEN",
+            "message": "Avoid non-native interactive elements. If using native HTML is not possible, add an appropriate role and support for tabbing, mouse, keyboard, and touch inputs to an interactive content element.",
+            "effort": "5min",
+            "debt": "5min",
+            "author": "getabalewkemaw@gmail.com",
+            "tags": [
+                "accessibility",
+                "react"
+            ],
+            "creationDate": "2026-12-06T05:45:46+0000",
+            "updateDate": "2026-12-06T06:37:27+0000",
+            "type": "CODE_SMELL",
+            "scope": "MAIN",
+            "quickFixAvailable": false,
+            "messageFormattings": [],
+            "codeVariants": [],
+            "cleanCodeAttribute": "CONVENTIONAL",
+            "cleanCodeAttributeCategory": "CONSISTENT",
+            "impacts": [
+                {
+                    "softwareQuality": "MAINTAINABILITY",
+                    "severity": "LOW"
+                },
+                {
+                    "softwareQuality": "RELIABILITY",
+                    "severity": "MEDIUM"
+                }
+            ],
+            "issueStatus": "OPEN",
+            "prioritizedRule": false,
+            "fromSonarQubeUpdate": false,
+            "internalTags": [],
+            "linkedTicketStatus": "NOT_LINKED"
+        },
+        {
+            "key": "a88e4ff4-3e33-4565-ba64-ab911cedbd84",
+            "rule": "javascript:S9383",
+            "severity": "MAJOR",
+            "component": "Student-Management-System:client/src/components/Student.js",
+            "project": "Student-Management-System",
+            "line": 47,
+            "hash": "ae41048d5a84781f70523b3a0c12c85c",
+            "textRange": {
+                "startLine": 47,
+                "endLine": 47,
+                "startOffset": 4,
+                "endOffset": 16
+            },
+            "flows": [],
+            "status": "OPEN",
+            "message": "Promises must be awaited, end with a call to .catch, end with a call to .then with a rejection handler or be explicitly marked as ignored with the `void` operator.",
+            "effort": "5min",
+            "debt": "5min",
+            "author": "getabalewkemaw@gmail.com",
+            "tags": [
+                "async",
+                "es2017",
+                "type-dependent",
+                "promise"
+            ],
+            "creationDate": "2026-12-06T05:45:46+0000",
+            "updateDate": "2026-12-06T06:37:27+0000",
+            "type": "BUG",
+            "scope": "MAIN",
+            "quickFixAvailable": true,
+            "messageFormattings": [],
+            "codeVariants": [],
+            "cleanCodeAttribute": "LOGICAL",
+            "cleanCodeAttributeCategory": "INTENTIONAL",
+            "impacts": [
+                {
+                    "softwareQuality": "RELIABILITY",
+                    "severity": "MEDIUM"
+                }
+            ],
+            "issueStatus": "OPEN",
+            "prioritizedRule": false,
+            "fromSonarQubeUpdate": false,
+            "internalTags": [],
+            "linkedTicketStatus": "NOT_LINKED"
+        },
+        {
+            "key": "dd599261-9bde-4d30-820b-e99dc4e4af99",
+            "rule": "javascript:S9383",
+            "severity": "MAJOR",
+            "component": "Student-Management-System:client/src/components/StudentDetailPanel.js",
+            "project": "Student-Management-System",
+            "line": 71,
+            "hash": "eae67ff96afcbd0aa8348c6ac1503a8a",
+            "textRange": {
+                "startLine": 71,
+                "endLine": 71,
+                "startOffset": 8,
+                "endOffset": 15
+            },
+            "flows": [],
+            "status": "OPEN",
+            "message": "Promises must be awaited, end with a call to .catch, end with a call to .then with a rejection handler or be explicitly marked as ignored with the `void` operator.",
+            "effort": "5min",
+            "debt": "5min",
+            "author": "getabalewkemaw@gmail.com",
+            "tags": [
+                "async",
+                "es2017",
+                "type-dependent",
+                "promise"
+            ],
+            "creationDate": "2026-12-06T05:45:46+0000",
+            "updateDate": "2026-12-06T06:37:27+0000",
+            "type": "BUG",
+            "scope": "MAIN",
+            "quickFixAvailable": true,
+            "messageFormattings": [],
+            "codeVariants": [],
+            "cleanCodeAttribute": "LOGICAL",
+            "cleanCodeAttributeCategory": "INTENTIONAL",
+            "impacts": [
+                {
+                    "softwareQuality": "RELIABILITY",
+                    "severity": "MEDIUM"
+                }
+            ],
+            "issueStatus": "OPEN",
+            "prioritizedRule": false,
+            "fromSonarQubeUpdate": false,
+            "internalTags": [],
+            "linkedTicketStatus": "NOT_LINKED"
+        },
+        {
+            "key": "084f9bae-9d57-4dc7-ae37-92769eaf445b",
+            "rule": "javascript:S6853",
+            "severity": "MAJOR",
+            "component": "Student-Management-System:client/src/components/StudentDetailPanel.js",
+            "project": "Student-Management-System",
+            "line": 221,
+            "hash": "5ecbb511b89aefb39c2c7682356809ad",
+            "textRange": {
+                "startLine": 221,
+                "endLine": 221,
+                "startOffset": 25,
+                "endOffset": 30
+            },
+            "flows": [],
+            "status": "OPEN",
+            "message": "A form label must be associated with a control.",
+            "effort": "5min",
+            "debt": "5min",
+            "author": "getabalewkemaw@gmail.com",
+            "tags": [
+                "accessibility",
+                "react"
+            ],
+            "creationDate": "2026-12-06T05:45:46+0000",
+            "updateDate": "2026-12-06T06:37:27+0000",
+            "type": "CODE_SMELL",
+            "scope": "MAIN",
+            "quickFixAvailable": false,
+            "messageFormattings": [],
+            "codeVariants": [],
+            "cleanCodeAttribute": "LOGICAL",
+            "cleanCodeAttributeCategory": "INTENTIONAL",
+            "impacts": [
+                {
+                    "softwareQuality": "RELIABILITY",
+                    "severity": "MEDIUM"
+                }
+            ],
+            "issueStatus": "OPEN",
+            "prioritizedRule": false,
+            "fromSonarQubeUpdate": false,
+            "internalTags": [],
+            "linkedTicketStatus": "NOT_LINKED"
+        },
+        {
+            "key": "5ab065a2-6d45-4959-bb22-cbac2f6b112b",
+            "rule": "javascript:S6853",
+            "severity": "MAJOR",
+            "component": "Student-Management-System:client/src/components/StudentDetailPanel.js",
+            "project": "Student-Management-System",
+            "line": 225,
+            "hash": "d4f17cb3e4897e73d0f67db65e3ad410",
+            "textRange": {
+                "startLine": 225,
+                "endLine": 225,
+                "startOffset": 25,
+                "endOffset": 30
+            },
+            "flows": [],
+            "status": "OPEN",
+            "message": "A form label must be associated with a control.",
+            "effort": "5min",
+            "debt": "5min",
+            "author": "getabalewkemaw@gmail.com",
+            "tags": [
+                "accessibility",
+                "react"
+            ],
+            "creationDate": "2026-12-06T05:45:46+0000",
+            "updateDate": "2026-12-06T06:37:27+0000",
+            "type": "CODE_SMELL",
+            "scope": "MAIN",
+            "quickFixAvailable": false,
+            "messageFormattings": [],
+            "codeVariants": [],
+            "cleanCodeAttribute": "LOGICAL",
+            "cleanCodeAttributeCategory": "INTENTIONAL",
+            "impacts": [
+                {
+                    "softwareQuality": "RELIABILITY",
+                    "severity": "MEDIUM"
+                }
+            ],
+            "issueStatus": "OPEN",
+            "prioritizedRule": false,
+            "fromSonarQubeUpdate": false,
+            "internalTags": [],
+            "linkedTicketStatus": "NOT_LINKED"
+        },
+        {
+            "key": "2583ebe1-0557-4fe4-a348-14c28f20c806",
+            "rule": "javascript:S6853",
+            "severity": "MAJOR",
+            "component": "Student-Management-System:client/src/components/StudentDetailPanel.js",
+            "project": "Student-Management-System",
+            "line": 238,
+            "hash": "96e63d2eb3e596e278a04298253e502a",
+            "textRange": {
+                "startLine": 238,
+                "endLine": 238,
+                "startOffset": 25,
+                "endOffset": 30
+            },
+            "flows": [],
+            "status": "OPEN",
+            "message": "A form label must be associated with a control.",
+            "effort": "5min",
+            "debt": "5min",
+            "author": "getabalewkemaw@gmail.com",
+            "tags": [
+                "accessibility",
+                "react"
+            ],
+            "creationDate": "2026-12-06T05:45:46+0000",
+            "updateDate": "2026-12-06T06:37:27+0000",
+            "type": "CODE_SMELL",
+            "scope": "MAIN",
+            "quickFixAvailable": false,
+            "messageFormattings": [],
+            "codeVariants": [],
+            "cleanCodeAttribute": "LOGICAL",
+            "cleanCodeAttributeCategory": "INTENTIONAL",
+            "impacts": [
+                {
+                    "softwareQuality": "RELIABILITY",
+                    "severity": "MEDIUM"
+                }
+            ],
+            "issueStatus": "OPEN",
+            "prioritizedRule": false,
+            "fromSonarQubeUpdate": false,
+            "internalTags": [],
+            "linkedTicketStatus": "NOT_LINKED"
+        },
+        {
+            "key": "255980af-202c-446d-a269-65ba3fe6daf2",
+            "rule": "javascript:S6853",
+            "severity": "MAJOR",
+            "component": "Student-Management-System:client/src/components/StudentDetailPanel.js",
+            "project": "Student-Management-System",
+            "line": 242,
+            "hash": "e32548fddcbd40a2da8d0f81a43e22c6",
+            "textRange": {
+                "startLine": 242,
+                "endLine": 242,
+                "startOffset": 25,
+                "endOffset": 30
+            },
+            "flows": [],
+            "status": "OPEN",
+            "message": "A form label must be associated with a control.",
+            "effort": "5min",
+            "debt": "5min",
+            "author": "getabalewkemaw@gmail.com",
+            "tags": [
+                "accessibility",
+                "react"
+            ],
+            "creationDate": "2026-12-06T05:45:46+0000",
+            "updateDate": "2026-12-06T06:37:27+0000",
+            "type": "CODE_SMELL",
+            "scope": "MAIN",
+            "quickFixAvailable": false,
+            "messageFormattings": [],
+            "codeVariants": [],
+            "cleanCodeAttribute": "LOGICAL",
+            "cleanCodeAttributeCategory": "INTENTIONAL",
+            "impacts": [
+                {
+                    "softwareQuality": "RELIABILITY",
+                    "severity": "MEDIUM"
+                }
+            ],
+            "issueStatus": "OPEN",
+            "prioritizedRule": false,
+            "fromSonarQubeUpdate": false,
+            "internalTags": [],
+            "linkedTicketStatus": "NOT_LINKED"
+        },
+        {
+            "key": "4311a094-4e20-4e27-8e8b-ad38d014c808",
+            "rule": "javascript:S6853",
+            "severity": "MAJOR",
+            "component": "Student-Management-System:client/src/components/StudentDetailPanel.js",
+            "project": "Student-Management-System",
+            "line": 248,
+            "hash": "47e58adde6585aa3607c7e41b9ec943b",
+            "textRange": {
+                "startLine": 248,
+                "endLine": 248,
+                "startOffset": 21,
+                "endOffset": 26
+            },
+            "flows": [],
+            "status": "OPEN",
+            "message": "A form label must be associated with a control.",
+            "effort": "5min",
+            "debt": "5min",
+            "author": "getabalewkemaw@gmail.com",
+            "tags": [
+                "accessibility",
+                "react"
+            ],
+            "creationDate": "2026-12-06T05:45:46+0000",
+            "updateDate": "2026-12-06T06:37:27+0000",
+            "type": "CODE_SMELL",
+            "scope": "MAIN",
+            "quickFixAvailable": false,
+            "messageFormattings": [],
+            "codeVariants": [],
+            "cleanCodeAttribute": "LOGICAL",
+            "cleanCodeAttributeCategory": "INTENTIONAL",
+            "impacts": [
+                {
+                    "softwareQuality": "RELIABILITY",
+                    "severity": "MEDIUM"
+                }
+            ],
+            "issueStatus": "OPEN",
+            "prioritizedRule": false,
+            "fromSonarQubeUpdate": false,
+            "internalTags": [],
+            "linkedTicketStatus": "NOT_LINKED"
+        },
+        {
+            "key": "3025538d-83a5-4ccc-89f4-fd66bdd1e1de",
+            "rule": "javascript:S6853",
+            "severity": "MAJOR",
+            "component": "Student-Management-System:client/src/components/StudentDetailPanel.js",
+            "project": "Student-Management-System",
+            "line": 254,
+            "hash": "edc35469fc0c8864c7af90cfb93f57a3",
+            "textRange": {
+                "startLine": 254,
+                "endLine": 254,
+                "startOffset": 25,
+                "endOffset": 30
+            },
+            "flows": [],
+            "status": "OPEN",
+            "message": "A form label must be associated with a control.",
+            "effort": "5min",
+            "debt": "5min",
+            "author": "getabalewkemaw@gmail.com",
+            "tags": [
+                "accessibility",
+                "react"
+            ],
+            "creationDate": "2026-12-06T05:45:46+0000",
+            "updateDate": "2026-12-06T06:37:27+0000",
+            "type": "CODE_SMELL",
+            "scope": "MAIN",
+            "quickFixAvailable": false,
+            "messageFormattings": [],
+            "codeVariants": [],
+            "cleanCodeAttribute": "LOGICAL",
+            "cleanCodeAttributeCategory": "INTENTIONAL",
+            "impacts": [
+                {
+                    "softwareQuality": "RELIABILITY",
+                    "severity": "MEDIUM"
+                }
+            ],
+            "issueStatus": "OPEN",
+            "prioritizedRule": false,
+            "fromSonarQubeUpdate": false,
+            "internalTags": [],
+            "linkedTicketStatus": "NOT_LINKED"
+        },
+        {
+            "key": "e7df5e4a-e9cc-4e3d-8f05-9b18297cfdca",
+            "rule": "javascript:S6853",
+            "severity": "MAJOR",
+            "component": "Student-Management-System:client/src/components/StudentDetailPanel.js",
+            "project": "Student-Management-System",
+            "line": 263,
+            "hash": "9075442d57c311c6d6fcb3d973ccea5b",
+            "textRange": {
+                "startLine": 263,
+                "endLine": 263,
+                "startOffset": 25,
+                "endOffset": 30
+            },
+            "flows": [],
+            "status": "OPEN",
+            "message": "A form label must be associated with a control.",
+            "effort": "5min",
+            "debt": "5min",
+            "author": "getabalewkemaw@gmail.com",
+            "tags": [
+                "accessibility",
+                "react"
+            ],
+            "creationDate": "2026-12-06T05:45:46+0000",
+            "updateDate": "2026-12-06T06:37:27+0000",
+            "type": "CODE_SMELL",
+            "scope": "MAIN",
+            "quickFixAvailable": false,
+            "messageFormattings": [],
+            "codeVariants": [],
+            "cleanCodeAttribute": "LOGICAL",
+            "cleanCodeAttributeCategory": "INTENTIONAL",
+            "impacts": [
+                {
+                    "softwareQuality": "RELIABILITY",
+                    "severity": "MEDIUM"
+                }
+            ],
+            "issueStatus": "OPEN",
+            "prioritizedRule": false,
+            "fromSonarQubeUpdate": false,
+            "internalTags": [],
+            "linkedTicketStatus": "NOT_LINKED"
+        },
+        {
+            "key": "8d1a79f2-de7d-49e9-b6ce-d748d8d94e06",
+            "rule": "javascript:S6853",
+            "severity": "MAJOR",
+            "component": "Student-Management-System:client/src/components/StudentDetailPanel.js",
+            "project": "Student-Management-System",
+            "line": 274,
+            "hash": "70df85dc64b737c1f07c78a45050ed9c",
+            "textRange": {
+                "startLine": 274,
+                "endLine": 274,
+                "startOffset": 21,
+                "endOffset": 26
+            },
+            "flows": [],
+            "status": "OPEN",
+            "message": "A form label must be associated with a control.",
+            "effort": "5min",
+            "debt": "5min",
+            "author": "getabalewkemaw@gmail.com",
+            "tags": [
+                "accessibility",
+                "react"
+            ],
+            "creationDate": "2026-12-06T05:45:46+0000",
+            "updateDate": "2026-12-06T06:37:27+0000",
+            "type": "CODE_SMELL",
+            "scope": "MAIN",
+            "quickFixAvailable": false,
+            "messageFormattings": [],
+            "codeVariants": [],
+            "cleanCodeAttribute": "LOGICAL",
+            "cleanCodeAttributeCategory": "INTENTIONAL",
+            "impacts": [
+                {
+                    "softwareQuality": "RELIABILITY",
+                    "severity": "MEDIUM"
+                }
+            ],
+            "issueStatus": "OPEN",
+            "prioritizedRule": false,
+            "fromSonarQubeUpdate": false,
+            "internalTags": [],
+            "linkedTicketStatus": "NOT_LINKED"
+        },
+        {
+            "key": "683fe03c-f034-40ec-af48-7f41e688294b",
+            "rule": "javascript:S6853",
+            "severity": "MAJOR",
+            "component": "Student-Management-System:client/src/components/StudentDetailPanel.js",
+            "project": "Student-Management-System",
+            "line": 282,
+            "hash": "4a091ca44246de6cd6bf23cd6d616af0",
+            "textRange": {
+                "startLine": 282,
+                "endLine": 282,
+                "startOffset": 21,
+                "endOffset": 26
+            },
+            "flows": [],
+            "status": "OPEN",
+            "message": "A form label must be associated with a control.",
+            "effort": "5min",
+            "debt": "5min",
+            "author": "getabalewkemaw@gmail.com",
+            "tags": [
+                "accessibility",
+                "react"
+            ],
+            "creationDate": "2026-12-06T05:45:46+0000",
+            "updateDate": "2026-12-06T06:37:27+0000",
+            "type": "CODE_SMELL",
+            "scope": "MAIN",
+            "quickFixAvailable": false,
+            "messageFormattings": [],
+            "codeVariants": [],
+            "cleanCodeAttribute": "LOGICAL",
+            "cleanCodeAttributeCategory": "INTENTIONAL",
+            "impacts": [
+                {
+                    "softwareQuality": "RELIABILITY",
+                    "severity": "MEDIUM"
+                }
+            ],
+            "issueStatus": "OPEN",
+            "prioritizedRule": false,
+            "fromSonarQubeUpdate": false,
+            "internalTags": [],
+            "linkedTicketStatus": "NOT_LINKED"
+        },
+        {
+            "key": "390e27f3-77c3-448c-b052-974ce6d75cc7",
+            "rule": "javascript:S6853",
+            "severity": "MAJOR",
+            "component": "Student-Management-System:client/src/components/StudentDetailPanel.js",
+            "project": "Student-Management-System",
+            "line": 381,
+            "hash": "5dab57b2ec8f53529cad1a5f970dd407",
+            "textRange": {
+                "startLine": 381,
+                "endLine": 381,
+                "startOffset": 29,
+                "endOffset": 34
+            },
+            "flows": [],
+            "status": "OPEN",
+            "message": "A form label must be associated with a control.",
+            "effort": "5min",
+            "debt": "5min",
+            "author": "getabalewkemaw@gmail.com",
+            "tags": [
+                "accessibility",
+                "react"
+            ],
+            "creationDate": "2026-12-06T05:45:46+0000",
+            "updateDate": "2026-12-06T06:37:27+0000",
+            "type": "CODE_SMELL",
+            "scope": "MAIN",
+            "quickFixAvailable": false,
+            "messageFormattings": [],
+            "codeVariants": [],
+            "cleanCodeAttribute": "LOGICAL",
+            "cleanCodeAttributeCategory": "INTENTIONAL",
+            "impacts": [
+                {
+                    "softwareQuality": "RELIABILITY",
+                    "severity": "MEDIUM"
+                }
+            ],
+            "issueStatus": "OPEN",
+            "prioritizedRule": false,
+            "fromSonarQubeUpdate": false,
+            "internalTags": [],
+            "linkedTicketStatus": "NOT_LINKED"
+        },
+        {
+            "key": "3324cbf3-e2f3-444a-845e-1ea4e23925d0",
+            "rule": "javascript:S6853",
+            "severity": "MAJOR",
+            "component": "Student-Management-System:client/src/components/StudentDetailPanel.js",
+            "project": "Student-Management-System",
+            "line": 392,
+            "hash": "d5f6387f71b64e93fb8f9bdb61df87f9",
+            "textRange": {
+                "startLine": 392,
+                "endLine": 392,
+                "startOffset": 29,
+                "endOffset": 34
+            },
+            "flows": [],
+            "status": "OPEN",
+            "message": "A form label must be associated with a control.",
+            "effort": "5min",
+            "debt": "5min",
+            "author": "getabalewkemaw@gmail.com",
+            "tags": [
+                "accessibility",
+                "react"
+            ],
+            "creationDate": "2026-12-06T05:45:46+0000",
+            "updateDate": "2026-12-06T06:37:27+0000",
+            "type": "CODE_SMELL",
+            "scope": "MAIN",
+            "quickFixAvailable": false,
+            "messageFormattings": [],
+            "codeVariants": [],
+            "cleanCodeAttribute": "LOGICAL",
+            "cleanCodeAttributeCategory": "INTENTIONAL",
+            "impacts": [
+                {
+                    "softwareQuality": "RELIABILITY",
+                    "severity": "MEDIUM"
+                }
+            ],
+            "issueStatus": "OPEN",
+            "prioritizedRule": false,
+            "fromSonarQubeUpdate": false,
+            "internalTags": [],
+            "linkedTicketStatus": "NOT_LINKED"
+        },
+        {
+            "key": "eaf6fc8f-dc26-4365-a2da-938243bb5b2f",
+            "rule": "javascript:S6853",
+            "severity": "MAJOR",
+            "component": "Student-Management-System:client/src/components/StudentDetailPanel.js",
+            "project": "Student-Management-System",
+            "line": 403,
+            "hash": "c799a97c4d899f4b5d867ab6edee4509",
+            "textRange": {
+                "startLine": 403,
+                "endLine": 403,
+                "startOffset": 25,
+                "endOffset": 30
+            },
+            "flows": [],
+            "status": "OPEN",
+            "message": "A form label must be associated with a control.",
+            "effort": "5min",
+            "debt": "5min",
+            "author": "getabalewkemaw@gmail.com",
+            "tags": [
+                "accessibility",
+                "react"
+            ],
+            "creationDate": "2026-12-06T05:45:46+0000",
+            "updateDate": "2026-12-06T06:37:27+0000",
+            "type": "CODE_SMELL",
+            "scope": "MAIN",
+            "quickFixAvailable": false,
+            "messageFormattings": [],
+            "codeVariants": [],
+            "cleanCodeAttribute": "LOGICAL",
+            "cleanCodeAttributeCategory": "INTENTIONAL",
+            "impacts": [
+                {
+                    "softwareQuality": "RELIABILITY",
+                    "severity": "MEDIUM"
+                }
+            ],
+            "issueStatus": "OPEN",
+            "prioritizedRule": false,
+            "fromSonarQubeUpdate": false,
+            "internalTags": [],
+            "linkedTicketStatus": "NOT_LINKED"
+        },
+        {
+            "key": "4da92f9b-3206-41bf-b664-729f559264f7",
+            "rule": "javascript:S6853",
+            "severity": "MAJOR",
+            "component": "Student-Management-System:client/src/components/StudentDetailPanel.js",
+            "project": "Student-Management-System",
+            "line": 511,
+            "hash": "5dab57b2ec8f53529cad1a5f970dd407",
+            "textRange": {
+                "startLine": 511,
+                "endLine": 511,
+                "startOffset": 29,
+                "endOffset": 34
+            },
+            "flows": [],
+            "status": "OPEN",
+            "message": "A form label must be associated with a control.",
+            "effort": "5min",
+            "debt": "5min",
+            "author": "getabalewkemaw@gmail.com",
+            "tags": [
+                "accessibility",
+                "react"
+            ],
+            "creationDate": "2026-12-06T05:45:46+0000",
+            "updateDate": "2026-12-06T06:37:27+0000",
+            "type": "CODE_SMELL",
+            "scope": "MAIN",
+            "quickFixAvailable": false,
+            "messageFormattings": [],
+            "codeVariants": [],
+            "cleanCodeAttribute": "LOGICAL",
+            "cleanCodeAttributeCategory": "INTENTIONAL",
+            "impacts": [
+                {
+                    "softwareQuality": "RELIABILITY",
+                    "severity": "MEDIUM"
+                }
+            ],
+            "issueStatus": "OPEN",
+            "prioritizedRule": false,
+            "fromSonarQubeUpdate": false,
+            "internalTags": [],
+            "linkedTicketStatus": "NOT_LINKED"
+        },
+        {
+            "key": "b4d4d341-eaf1-42fa-ae8c-9400794dea6e",
+            "rule": "javascript:S6853",
+            "severity": "MAJOR",
+            "component": "Student-Management-System:client/src/components/StudentDetailPanel.js",
+            "project": "Student-Management-System",
+            "line": 522,
+            "hash": "1937501039a04d85fd39461faedafc3e",
+            "textRange": {
+                "startLine": 522,
+                "endLine": 522,
+                "startOffset": 29,
+                "endOffset": 34
+            },
+            "flows": [],
+            "status": "OPEN",
+            "message": "A form label must be associated with a control.",
+            "effort": "5min",
+            "debt": "5min",
+            "author": "getabalewkemaw@gmail.com",
+            "tags": [
+                "accessibility",
+                "react"
+            ],
+            "creationDate": "2026-12-06T05:45:46+0000",
+            "updateDate": "2026-12-06T06:37:27+0000",
+            "type": "CODE_SMELL",
+            "scope": "MAIN",
+            "quickFixAvailable": false,
+            "messageFormattings": [],
+            "codeVariants": [],
+            "cleanCodeAttribute": "LOGICAL",
+            "cleanCodeAttributeCategory": "INTENTIONAL",
+            "impacts": [
+                {
+                    "softwareQuality": "RELIABILITY",
+                    "severity": "MEDIUM"
+                }
+            ],
+            "issueStatus": "OPEN",
+            "prioritizedRule": false,
+            "fromSonarQubeUpdate": false,
+            "internalTags": [],
+            "linkedTicketStatus": "NOT_LINKED"
+        },
+        {
+            "key": "fb0221c1-a206-43b4-ad19-545839ca5097",
+            "rule": "javascript:S6853",
+            "severity": "MAJOR",
+            "component": "Student-Management-System:client/src/components/StudentDetailPanel.js",
+            "project": "Student-Management-System",
+            "line": 536,
+            "hash": "6449d9e9c20948d1865e7290a50363ca",
+            "textRange": {
+                "startLine": 536,
+                "endLine": 536,
+                "startOffset": 29,
+                "endOffset": 34
+            },
+            "flows": [],
+            "status": "OPEN",
+            "message": "A form label must be associated with a control.",
+            "effort": "5min",
+            "debt": "5min",
+            "author": "getabalewkemaw@gmail.com",
+            "tags": [
+                "accessibility",
+                "react"
+            ],
+            "creationDate": "2026-12-06T05:45:46+0000",
+            "updateDate": "2026-12-06T06:37:27+0000",
+            "type": "CODE_SMELL",
+            "scope": "MAIN",
+            "quickFixAvailable": false,
+            "messageFormattings": [],
+            "codeVariants": [],
+            "cleanCodeAttribute": "LOGICAL",
+            "cleanCodeAttributeCategory": "INTENTIONAL",
+            "impacts": [
+                {
+                    "softwareQuality": "RELIABILITY",
+                    "severity": "MEDIUM"
+                }
+            ],
+            "issueStatus": "OPEN",
+            "prioritizedRule": false,
+            "fromSonarQubeUpdate": false,
+            "internalTags": [],
+            "linkedTicketStatus": "NOT_LINKED"
+        },
+        {
+            "key": "cc12930a-c10b-4c1a-b351-6cb3cbf505ae",
+            "rule": "javascript:S6853",
+            "severity": "MAJOR",
+            "component": "Student-Management-System:client/src/components/StudentDetailPanel.js",
+            "project": "Student-Management-System",
+            "line": 548,
+            "hash": "8046eba4ebe21fada567b98275a90577",
+            "textRange": {
+                "startLine": 548,
+                "endLine": 548,
+                "startOffset": 29,
+                "endOffset": 34
+            },
+            "flows": [],
+            "status": "OPEN",
+            "message": "A form label must be associated with a control.",
+            "effort": "5min",
+            "debt": "5min",
+            "author": "getabalewkemaw@gmail.com",
+            "tags": [
+                "accessibility",
+                "react"
+            ],
+            "creationDate": "2026-12-06T05:45:46+0000",
+            "updateDate": "2026-12-06T06:37:27+0000",
+            "type": "CODE_SMELL",
+            "scope": "MAIN",
+            "quickFixAvailable": false,
+            "messageFormattings": [],
+            "codeVariants": [],
+            "cleanCodeAttribute": "LOGICAL",
+            "cleanCodeAttributeCategory": "INTENTIONAL",
+            "impacts": [
+                {
+                    "softwareQuality": "RELIABILITY",
+                    "severity": "MEDIUM"
+                }
+            ],
+            "issueStatus": "OPEN",
+            "prioritizedRule": false,
+            "fromSonarQubeUpdate": false,
+            "internalTags": [],
+            "linkedTicketStatus": "NOT_LINKED"
+        },
+        {
+            "key": "d3790822-0b1c-46b7-a2ee-08ba8fa786de",
+            "rule": "javascript:S9383",
+            "severity": "MAJOR",
+            "component": "Student-Management-System:client/src/pages/admin/AdminDashboard.js",
+            "project": "Student-Management-System",
+            "line": 48,
+            "hash": "eae67ff96afcbd0aa8348c6ac1503a8a",
+            "textRange": {
+                "startLine": 48,
+                "endLine": 48,
+                "startOffset": 8,
+                "endOffset": 15
+            },
+            "flows": [],
+            "status": "OPEN",
+            "message": "Promises must be awaited, end with a call to .catch, end with a call to .then with a rejection handler or be explicitly marked as ignored with the `void` operator.",
+            "effort": "5min",
+            "debt": "5min",
+            "author": "getabalewkemaw@gmail.com",
+            "tags": [
+                "async",
+                "es2017",
+                "type-dependent",
+                "promise"
+            ],
+            "creationDate": "2026-12-06T05:45:46+0000",
+            "updateDate": "2026-12-06T06:37:27+0000",
+            "type": "BUG",
+            "scope": "MAIN",
+            "quickFixAvailable": true,
+            "messageFormattings": [],
+            "codeVariants": [],
+            "cleanCodeAttribute": "LOGICAL",
+            "cleanCodeAttributeCategory": "INTENTIONAL",
+            "impacts": [
+                {
+                    "softwareQuality": "RELIABILITY",
+                    "severity": "MEDIUM"
+                }
+            ],
+            "issueStatus": "OPEN",
+            "prioritizedRule": false,
+            "fromSonarQubeUpdate": false,
+            "internalTags": [],
+            "linkedTicketStatus": "NOT_LINKED"
+        },
+        {
+            "key": "e66ef662-87dd-47fe-ac02-a458159e1ef8",
+            "rule": "javascript:S2871",
+            "severity": "CRITICAL",
+            "component": "Student-Management-System:client/src/pages/admin/AdminDashboard.js",
+            "project": "Student-Management-System",
+            "line": 56,
+            "hash": "458463b12941af4098a2a9b12f214568",
+            "textRange": {
+                "startLine": 56,
+                "endLine": 56,
+                "startOffset": 31,
+                "endOffset": 35
+            },
+            "flows": [],
+            "status": "OPEN",
+            "message": "Provide a compare function to avoid sorting elements alphabetically.",
+            "effort": "10min",
+            "debt": "10min",
+            "author": "getabalewkemaw@gmail.com",
+            "tags": [
+                "type-dependent",
+                "bad-practice"
+            ],
+            "creationDate": "2026-12-06T05:45:46+0000",
+            "updateDate": "2026-12-06T06:37:27+0000",
+            "type": "BUG",
+            "scope": "MAIN",
+            "quickFixAvailable": false,
+            "messageFormattings": [],
+            "codeVariants": [],
+            "cleanCodeAttribute": "CLEAR",
+            "cleanCodeAttributeCategory": "INTENTIONAL",
+            "impacts": [
+                {
+                    "softwareQuality": "RELIABILITY",
+                    "severity": "HIGH"
+                }
+            ],
+            "issueStatus": "OPEN",
+            "prioritizedRule": false,
+            "fromSonarQubeUpdate": false,
+            "internalTags": [],
+            "linkedTicketStatus": "NOT_LINKED"
+        },
+        {
+            "key": "92113e69-e1b3-45aa-a594-df4aa379b3c7",
+            "rule": "javascript:S9383",
+            "severity": "MAJOR",
+            "component": "Student-Management-System:client/src/pages/faculty/FacultyDashboard.js",
+            "project": "Student-Management-System",
+            "line": 59,
+            "hash": "4837b19e0a2aaecf55415b8466ce92fe",
+            "textRange": {
+                "startLine": 59,
+                "endLine": 59,
+                "startOffset": 8,
+                "endOffset": 18
+            },
+            "flows": [],
+            "status": "OPEN",
+            "message": "Promises must be awaited, end with a call to .catch, end with a call to .then with a rejection handler or be explicitly marked as ignored with the `void` operator.",
+            "effort": "5min",
+            "debt": "5min",
+            "author": "getabalewkemaw@gmail.com",
+            "tags": [
+                "async",
+                "es2017",
+                "type-dependent",
+                "promise"
+            ],
+            "creationDate": "2026-12-06T05:45:46+0000",
+            "updateDate": "2026-12-06T06:37:27+0000",
+            "type": "BUG",
+            "scope": "MAIN",
+            "quickFixAvailable": true,
+            "messageFormattings": [],
+            "codeVariants": [],
+            "cleanCodeAttribute": "LOGICAL",
+            "cleanCodeAttributeCategory": "INTENTIONAL",
+            "impacts": [
+                {
+                    "softwareQuality": "RELIABILITY",
+                    "severity": "MEDIUM"
+                }
+            ],
+            "issueStatus": "OPEN",
+            "prioritizedRule": false,
+            "fromSonarQubeUpdate": false,
+            "internalTags": [],
+            "linkedTicketStatus": "NOT_LINKED"
+        },
+        {
+            "key": "906d8b4f-c3dc-4888-a08d-d8ee50f9cad6",
+            "rule": "javascript:S6853",
+            "severity": "MAJOR",
+            "component": "Student-Management-System:client/src/pages/faculty/FacultyDashboard.js",
+            "project": "Student-Management-System",
+            "line": 757,
+            "hash": "f9b8de448022603b9eb0d09e34d4e033",
+            "textRange": {
+                "startLine": 757,
+                "endLine": 757,
+                "startOffset": 21,
+                "endOffset": 26
+            },
+            "flows": [],
+            "status": "OPEN",
+            "message": "A form label must be associated with a control.",
+            "effort": "5min",
+            "debt": "5min",
+            "author": "getabalewkemaw@gmail.com",
+            "tags": [
+                "accessibility",
+                "react"
+            ],
+            "creationDate": "2026-12-06T05:45:46+0000",
+            "updateDate": "2026-12-06T06:37:27+0000",
+            "type": "CODE_SMELL",
+            "scope": "MAIN",
+            "quickFixAvailable": false,
+            "messageFormattings": [],
+            "codeVariants": [],
+            "cleanCodeAttribute": "LOGICAL",
+            "cleanCodeAttributeCategory": "INTENTIONAL",
+            "impacts": [
+                {
+                    "softwareQuality": "RELIABILITY",
+                    "severity": "MEDIUM"
+                }
+            ],
+            "issueStatus": "OPEN",
+            "prioritizedRule": false,
+            "fromSonarQubeUpdate": false,
+            "internalTags": [],
+            "linkedTicketStatus": "NOT_LINKED"
+        },
+        {
+            "key": "3548df59-4b26-4ad7-979b-8d2c5d564720",
+            "rule": "javascript:S6853",
+            "severity": "MAJOR",
+            "component": "Student-Management-System:client/src/pages/faculty/FacultyDashboard.js",
+            "project": "Student-Management-System",
+            "line": 761,
+            "hash": "2ba60f57e71455b34e84a8cc1dbac387",
+            "textRange": {
+                "startLine": 761,
+                "endLine": 761,
+                "startOffset": 21,
+                "endOffset": 26
+            },
+            "flows": [],
+            "status": "OPEN",
+            "message": "A form label must be associated with a control.",
+            "effort": "5min",
+            "debt": "5min",
+            "author": "getabalewkemaw@gmail.com",
+            "tags": [
+                "accessibility",
+                "react"
+            ],
+            "creationDate": "2026-12-06T05:45:46+0000",
+            "updateDate": "2026-12-06T06:37:27+0000",
+            "type": "CODE_SMELL",
+            "scope": "MAIN",
+            "quickFixAvailable": false,
+            "messageFormattings": [],
+            "codeVariants": [],
+            "cleanCodeAttribute": "LOGICAL",
+            "cleanCodeAttributeCategory": "INTENTIONAL",
+            "impacts": [
+                {
+                    "softwareQuality": "RELIABILITY",
+                    "severity": "MEDIUM"
+                }
+            ],
+            "issueStatus": "OPEN",
+            "prioritizedRule": false,
+            "fromSonarQubeUpdate": false,
+            "internalTags": [],
+            "linkedTicketStatus": "NOT_LINKED"
+        },
+        {
+            "key": "b0a73372-4929-4c65-9d2a-81617d42464f",
+            "rule": "javascript:S6853",
+            "severity": "MAJOR",
+            "component": "Student-Management-System:client/src/pages/faculty/FacultyDashboard.js",
+            "project": "Student-Management-System",
+            "line": 768,
+            "hash": "7aade6101a72cd586efbbad7b42d4782",
+            "textRange": {
+                "startLine": 768,
+                "endLine": 768,
+                "startOffset": 21,
+                "endOffset": 26
+            },
+            "flows": [],
+            "status": "OPEN",
+            "message": "A form label must be associated with a control.",
+            "effort": "5min",
+            "debt": "5min",
+            "author": "getabalewkemaw@gmail.com",
+            "tags": [
+                "accessibility",
+                "react"
+            ],
+            "creationDate": "2026-12-06T05:45:46+0000",
+            "updateDate": "2026-12-06T06:37:27+0000",
+            "type": "CODE_SMELL",
+            "scope": "MAIN",
+            "quickFixAvailable": false,
+            "messageFormattings": [],
+            "codeVariants": [],
+            "cleanCodeAttribute": "LOGICAL",
+            "cleanCodeAttributeCategory": "INTENTIONAL",
+            "impacts": [
+                {
+                    "softwareQuality": "RELIABILITY",
+                    "severity": "MEDIUM"
+                }
+            ],
+            "issueStatus": "OPEN",
+            "prioritizedRule": false,
+            "fromSonarQubeUpdate": false,
+            "internalTags": [],
+            "linkedTicketStatus": "NOT_LINKED"
+        },
+        {
+            "key": "df701e98-7c9d-45df-a575-50604aea2391",
+            "rule": "javascript:S9383",
+            "severity": "MAJOR",
+            "component": "Student-Management-System:client/src/pages/student/StudentDashboard.js",
+            "project": "Student-Management-System",
+            "line": 75,
+            "hash": "4837b19e0a2aaecf55415b8466ce92fe",
+            "textRange": {
+                "startLine": 75,
+                "endLine": 75,
+                "startOffset": 8,
+                "endOffset": 18
+            },
+            "flows": [],
+            "status": "OPEN",
+            "message": "Promises must be awaited, end with a call to .catch, end with a call to .then with a rejection handler or be explicitly marked as ignored with the `void` operator.",
+            "effort": "5min",
+            "debt": "5min",
+            "author": "getabalewkemaw@gmail.com",
+            "tags": [
+                "async",
+                "es2017",
+                "type-dependent",
+                "promise"
+            ],
+            "creationDate": "2026-12-06T05:45:46+0000",
+            "updateDate": "2026-12-06T06:37:27+0000",
+            "type": "BUG",
+            "scope": "MAIN",
+            "quickFixAvailable": true,
+            "messageFormattings": [],
+            "codeVariants": [],
+            "cleanCodeAttribute": "LOGICAL",
+            "cleanCodeAttributeCategory": "INTENTIONAL",
+            "impacts": [
+                {
+                    "softwareQuality": "RELIABILITY",
+                    "severity": "MEDIUM"
+                }
+            ],
+            "issueStatus": "OPEN",
+            "prioritizedRule": false,
+            "fromSonarQubeUpdate": false,
+            "internalTags": [],
+            "linkedTicketStatus": "NOT_LINKED"
+        },
+        {
+            "key": "f60e7884-a470-4c2d-b746-1b2e22ff8ac6",
+            "rule": "javascript:S6853",
+            "severity": "MAJOR",
+            "component": "Student-Management-System:client/src/pages/student/StudentDashboard.js",
+            "project": "Student-Management-System",
+            "line": 601,
+            "hash": "f9b8de448022603b9eb0d09e34d4e033",
+            "textRange": {
+                "startLine": 601,
+                "endLine": 601,
+                "startOffset": 21,
+                "endOffset": 26
+            },
+            "flows": [],
+            "status": "OPEN",
+            "message": "A form label must be associated with a control.",
+            "effort": "5min",
+            "debt": "5min",
+            "author": "getabalewkemaw@gmail.com",
+            "tags": [
+                "accessibility",
+                "react"
+            ],
+            "creationDate": "2026-12-06T05:45:46+0000",
+            "updateDate": "2026-12-06T06:37:27+0000",
+            "type": "CODE_SMELL",
+            "scope": "MAIN",
+            "quickFixAvailable": false,
+            "messageFormattings": [],
+            "codeVariants": [],
+            "cleanCodeAttribute": "LOGICAL",
+            "cleanCodeAttributeCategory": "INTENTIONAL",
+            "impacts": [
+                {
+                    "softwareQuality": "RELIABILITY",
+                    "severity": "MEDIUM"
+                }
+            ],
+            "issueStatus": "OPEN",
+            "prioritizedRule": false,
+            "fromSonarQubeUpdate": false,
+            "internalTags": [],
+            "linkedTicketStatus": "NOT_LINKED"
+        },
+        {
+            "key": "1fe5cc4a-33f5-4094-bb12-2eb9ccf6353a",
+            "rule": "javascript:S6853",
+            "severity": "MAJOR",
+            "component": "Student-Management-System:client/src/pages/student/StudentDashboard.js",
+            "project": "Student-Management-System",
+            "line": 605,
+            "hash": "73d5080e27cc80acb939cc830bb898b9",
+            "textRange": {
+                "startLine": 605,
+                "endLine": 605,
+                "startOffset": 21,
+                "endOffset": 26
+            },
+            "flows": [],
+            "status": "OPEN",
+            "message": "A form label must be associated with a control.",
+            "effort": "5min",
+            "debt": "5min",
+            "author": "getabalewkemaw@gmail.com",
+            "tags": [
+                "accessibility",
+                "react"
+            ],
+            "creationDate": "2026-12-06T05:45:46+0000",
+            "updateDate": "2026-12-06T06:37:27+0000",
+            "type": "CODE_SMELL",
+            "scope": "MAIN",
+            "quickFixAvailable": false,
+            "messageFormattings": [],
+            "codeVariants": [],
+            "cleanCodeAttribute": "LOGICAL",
+            "cleanCodeAttributeCategory": "INTENTIONAL",
+            "impacts": [
+                {
+                    "softwareQuality": "RELIABILITY",
+                    "severity": "MEDIUM"
+                }
+            ],
+            "issueStatus": "OPEN",
+            "prioritizedRule": false,
+            "fromSonarQubeUpdate": false,
+            "internalTags": [],
+            "linkedTicketStatus": "NOT_LINKED"
+        },
+        {
+            "key": "062d3c48-8f43-40ab-b1d4-ad407c8ba8fa",
+            "rule": "css:S9451",
+            "severity": "CRITICAL",
+            "component": "Student-Management-System:client/src/styles.css",
+            "project": "Student-Management-System",
+            "line": 366,
+            "hash": "00955c8cd081bca154656bf687fb3e45",
+            "textRange": {
+                "startLine": 366,
+                "endLine": 366,
+                "startOffset": 9,
+                "endOffset": 10
+            },
+            "flows": [],
+            "status": "OPEN",
+            "message": "Replace this U+00A0 NO-BREAK SPACE with ordinary whitespace.",
+            "effort": "5min",
+            "debt": "5min",
+            "author": "getabalewkemaw@gmail.com",
+            "tags": [],
+            "creationDate": "2026-12-06T05:45:46+0000",
+            "updateDate": "2026-12-06T06:37:27+0000",
+            "type": "BUG",
+            "scope": "MAIN",
+            "quickFixAvailable": false,
+            "messageFormattings": [],
+            "codeVariants": [],
+            "cleanCodeAttribute": "LOGICAL",
+            "cleanCodeAttributeCategory": "INTENTIONAL",
+            "impacts": [
+                {
+                    "softwareQuality": "RELIABILITY",
+                    "severity": "HIGH"
+                }
+            ],
+            "issueStatus": "OPEN",
+            "prioritizedRule": false,
+            "fromSonarQubeUpdate": false,
+            "internalTags": [],
+            "linkedTicketStatus": "NOT_LINKED"
+        },
+        {
+            "key": "6c484861-7fd7-4ee7-9627-4239c0131df9",
+            "rule": "css:S9451",
+            "severity": "CRITICAL",
+            "component": "Student-Management-System:client/src/styles.css",
+            "project": "Student-Management-System",
+            "line": 366,
+            "hash": "00955c8cd081bca154656bf687fb3e45",
+            "textRange": {
+                "startLine": 366,
+                "endLine": 366,
+                "startOffset": 13,
+                "endOffset": 14
+            },
+            "flows": [],
+            "status": "OPEN",
+            "message": "Replace this U+00A0 NO-BREAK SPACE with ordinary whitespace.",
+            "effort": "5min",
+            "debt": "5min",
+            "author": "getabalewkemaw@gmail.com",
+            "tags": [],
+            "creationDate": "2026-12-06T05:45:46+0000",
+            "updateDate": "2026-12-06T06:37:27+0000",
+            "type": "BUG",
+            "scope": "MAIN",
+            "quickFixAvailable": false,
+            "messageFormattings": [],
+            "codeVariants": [],
+            "cleanCodeAttribute": "LOGICAL",
+            "cleanCodeAttributeCategory": "INTENTIONAL",
+            "impacts": [
+                {
+                    "softwareQuality": "RELIABILITY",
+                    "severity": "HIGH"
+                }
+            ],
+            "issueStatus": "OPEN",
+            "prioritizedRule": false,
+            "fromSonarQubeUpdate": false,
+            "internalTags": [],
+            "linkedTicketStatus": "NOT_LINKED"
+        },
+        {
+            "key": "4d695460-37c5-4d6b-b329-02e309906303",
+            "rule": "javascript:S5689",
+            "severity": "MINOR",
+            "component": "Student-Management-System:server/index.js",
+            "project": "Student-Management-System",
+            "line": 17,
+            "hash": "4af77bcf43147b78489dd9c4043bfe01",
+            "textRange": {
+                "startLine": 17,
+                "endLine": 17,
+                "startOffset": 6,
+                "endOffset": 9
+            },
+            "flows": [],
+            "status": "OPEN",
+            "message": "This framework implicitly discloses version information by default. Make sure it is safe here.",
+            "effort": "5min",
+            "debt": "5min",
+            "author": "getabalewkemaw@gmail.com",
+            "tags": [
+                "cwe",
+                "express.js",
+                "former-hotspot"
+            ],
+            "creationDate": "2026-12-06T05:45:46+0000",
+            "updateDate": "2026-12-06T06:37:27+0000",
+            "type": "VULNERABILITY",
+            "scope": "MAIN",
+            "quickFixAvailable": false,
+            "messageFormattings": [],
+            "codeVariants": [],
+            "cleanCodeAttribute": "TRUSTWORTHY",
+            "cleanCodeAttributeCategory": "RESPONSIBLE",
+            "impacts": [
+                {
+                    "softwareQuality": "SECURITY",
+                    "severity": "LOW"
+                }
+            ],
+            "issueStatus": "OPEN",
+            "prioritizedRule": false,
+            "fromSonarQubeUpdate": false,
+            "internalTags": [],
+            "linkedTicketStatus": "NOT_LINKED"
+        },
+        {
+            "key": "5ff0918d-a862-41ec-8de7-496bb38cb64b",
+            "rule": "javascript:S5122",
+            "severity": "MAJOR",
+            "component": "Student-Management-System:server/index.js",
+            "project": "Student-Management-System",
+            "line": 24,
+            "hash": "c130ad820d45a83a455ca80ab658384e",
+            "textRange": {
+                "startLine": 24,
+                "endLine": 24,
+                "startOffset": 0,
+                "endOffset": 15
+            },
+            "flows": [],
+            "status": "OPEN",
+            "message": "Make sure that enabling CORS is safe here.",
+            "effort": "4h",
+            "debt": "4h",
+            "author": "getabalewkemaw@gmail.com",
+            "tags": [
+                "cwe",
+                "express.js",
+                "former-hotspot"
+            ],
+            "creationDate": "2026-12-06T05:45:46+0000",
+            "updateDate": "2026-12-06T06:37:27+0000",
+            "type": "VULNERABILITY",
+            "scope": "MAIN",
+            "quickFixAvailable": false,
+            "messageFormattings": [],
+            "codeVariants": [],
+            "cleanCodeAttribute": "COMPLETE",
+            "cleanCodeAttributeCategory": "INTENTIONAL",
+            "impacts": [
+                {
+                    "softwareQuality": "SECURITY",
+                    "severity": "MEDIUM"
+                }
+            ],
+            "issueStatus": "OPEN",
+            "prioritizedRule": false,
+            "fromSonarQubeUpdate": false,
+            "internalTags": [],
+            "linkedTicketStatus": "NOT_LINKED"
+        },
+        {
+            "key": "9ec7220d-8678-4968-8046-21ebe407aa84",
+            "rule": "javascript:S9383",
+            "severity": "MAJOR",
+            "component": "Student-Management-System:server/make_hash.js",
+            "project": "Student-Management-System",
+            "line": 3,
+            "hash": "6ecb85f8ecd2144fa75249f174f1d4d8",
+            "textRange": {
+                "startLine": 3,
+                "endLine": 6,
+                "startOffset": 0,
+                "endOffset": 5
+            },
+            "flows": [],
+            "status": "OPEN",
+            "message": "Promises must be awaited, end with a call to .catch, end with a call to .then with a rejection handler or be explicitly marked as ignored with the `void` operator.",
+            "effort": "5min",
+            "debt": "5min",
+            "author": "getabalewkemaw@gmail.com",
+            "tags": [
+                "async",
+                "es2017",
+                "type-dependent",
+                "promise"
+            ],
+            "creationDate": "2026-12-06T05:45:46+0000",
+            "updateDate": "2026-12-06T06:37:27+0000",
+            "type": "BUG",
+            "scope": "MAIN",
+            "quickFixAvailable": true,
+            "messageFormattings": [],
+            "codeVariants": [],
+            "cleanCodeAttribute": "LOGICAL",
+            "cleanCodeAttributeCategory": "INTENTIONAL",
+            "impacts": [
+                {
+                    "softwareQuality": "RELIABILITY",
+                    "severity": "MEDIUM"
+                }
+            ],
+            "issueStatus": "OPEN",
+            "prioritizedRule": false,
+            "fromSonarQubeUpdate": false,
+            "internalTags": [],
+            "linkedTicketStatus": "NOT_LINKED"
+        }
+    ],
+    "components": [
+        {
+            "key": "Student-Management-System:client/src/styles.css",
+            "enabled": true,
+            "qualifier": "FIL",
+            "name": "styles.css",
+            "longName": "client/src/styles.css",
+            "path": "client/src/styles.css"
+        },
+        {
+            "key": "Student-Management-System:client/src/components/Student.js",
+            "enabled": true,
+            "qualifier": "FIL",
+            "name": "Student.js",
+            "longName": "client/src/components/Student.js",
+            "path": "client/src/components/Student.js"
+        },
+        {
+            "key": "Student-Management-System:server/make_hash.js",
+            "enabled": true,
+            "qualifier": "FIL",
+            "name": "make_hash.js",
+            "longName": "server/make_hash.js",
+            "path": "server/make_hash.js"
+        },
+        {
+            "key": "Student-Management-System:server/index.js",
+            "enabled": true,
+            "qualifier": "FIL",
+            "name": "index.js",
+            "longName": "server/index.js",
+            "path": "server/index.js"
+        },
+        {
+            "key": "Student-Management-System:client/src/pages/faculty/FacultyDashboard.js",
+            "enabled": true,
+            "qualifier": "FIL",
+            "name": "FacultyDashboard.js",
+            "longName": "client/src/pages/faculty/FacultyDashboard.js",
+            "path": "client/src/pages/faculty/FacultyDashboard.js"
+        },
+        {
+            "key": "Student-Management-System:client/src/pages/admin/AdminDashboard.js",
+            "enabled": true,
+            "qualifier": "FIL",
+            "name": "AdminDashboard.js",
+            "longName": "client/src/pages/admin/AdminDashboard.js",
+            "path": "client/src/pages/admin/AdminDashboard.js"
+        },
+        {
+            "key": "Student-Management-System:client/src/components/StudentDetailPanel.js",
+            "enabled": true,
+            "qualifier": "FIL",
+            "name": "StudentDetailPanel.js",
+            "longName": "client/src/components/StudentDetailPanel.js",
+            "path": "client/src/components/StudentDetailPanel.js"
+        },
+        {
+            "key": "Student-Management-System:client/src/pages/student/StudentDashboard.js",
+            "enabled": true,
+            "qualifier": "FIL",
+            "name": "StudentDashboard.js",
+            "longName": "client/src/pages/student/StudentDashboard.js",
+            "path": "client/src/pages/student/StudentDashboard.js"
+        },
+        {
+            "key": "Student-Management-System:client/src/components/Modal.js",
+            "enabled": true,
+            "qualifier": "FIL",
+            "name": "Modal.js",
+            "longName": "client/src/components/Modal.js",
+            "path": "client/src/components/Modal.js"
+        },
+        {
+            "key": "Student-Management-System",
+            "enabled": true,
+            "qualifier": "TRK",
+            "name": "Student Management System",
+            "longName": "Student Management System"
+        }
+    ],
+    "facets": []
+}

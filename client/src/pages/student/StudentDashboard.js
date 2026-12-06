@@ -72,7 +72,7 @@ export default function StudentDashboard() {
             }
         }
 
-        loadAll();
+        void loadAll();
         return () => {
             cancelled = true;
         };
@@ -598,12 +598,12 @@ function ProfileTab({ profile, onSaved, user }) {
 
             <div className="field-row">
                 <div className="field">
-                    <label>Name</label>
-                    <input value={user?.name || ""} disabled />
+                    <label htmlFor="student-name">Name</label>
+                    <input id="student-name" value={user?.name || ""} disabled />
                 </div>
                 <div className="field">
-                    <label>Roll number</label>
-                    <input value={profile?.roll_number || ""} disabled />
+                    <label htmlFor="student-roll-number">Roll number</label>
+                    <input id="student-roll-number" value={profile?.roll_number || ""} disabled />
                 </div>
             </div>
 

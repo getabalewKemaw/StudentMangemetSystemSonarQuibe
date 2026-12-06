@@ -68,7 +68,7 @@ export default function StudentDetailPanel({ studentId, onClose, onUpdated, onDe
             }
         }
 
-        load();
+        void load();
         return () => {
             cancelled = true;
         };
@@ -218,12 +218,13 @@ function ProfileSection({ student, onUpdated, onDeleted }) {
             <form onSubmit={handleSave}>
                 <div className="field-row">
                     <div className="field">
-                        <label>Course</label>
-                        <input value={form.course} onChange={update("course")} />
+                        <label htmlFor="sdp-course">Course</label>
+                        <input id="sdp-course" value={form.course} onChange={update("course")} />
                     </div>
                     <div className="field">
-                        <label>Year</label>
+                        <label htmlFor="sdp-year">Year</label>
                         <input
+                            id="sdp-year"
                             type="number"
                             min="1"
                             max="6"
@@ -235,24 +236,25 @@ function ProfileSection({ student, onUpdated, onDeleted }) {
 
                 <div className="field-row">
                     <div className="field">
-                        <label>Phone</label>
-                        <input value={form.phone} onChange={update("phone")} />
+                        <label htmlFor="sdp-phone">Phone</label>
+                        <input id="sdp-phone" value={form.phone} onChange={update("phone")} />
                     </div>
                     <div className="field">
-                        <label>City</label>
-                        <input value={form.city} onChange={update("city")} />
+                        <label htmlFor="sdp-city">City</label>
+                        <input id="sdp-city" value={form.city} onChange={update("city")} />
                     </div>
                 </div>
 
                 <div className="field">
-                    <label>School</label>
-                    <input value={form.school} onChange={update("school")} />
+                    <label htmlFor="sdp-school">School</label>
+                    <input id="sdp-school" value={form.school} onChange={update("school")} />
                 </div>
 
                 <div className="field-row">
                     <div className="field">
-                        <label>10th %</label>
+                        <label htmlFor="sdp-tenth">10th %</label>
                         <input
+                            id="sdp-tenth"
                             type="number"
                             step="0.01"
                             value={form.tenth_percentage}
@@ -260,8 +262,9 @@ function ProfileSection({ student, onUpdated, onDeleted }) {
                         />
                     </div>
                     <div className="field">
-                        <label>12th %</label>
+                        <label htmlFor="sdp-twelfth">12th %</label>
                         <input
+                            id="sdp-twelfth"
                             type="number"
                             step="0.01"
                             value={form.twelfth_percentage}
@@ -271,16 +274,17 @@ function ProfileSection({ student, onUpdated, onDeleted }) {
                 </div>
 
                 <div className="field">
-                    <label>Year of passing (12th)</label>
+                    <label htmlFor="sdp-passing-year">Year of passing (12th)</label>
                     <input
+                        id="sdp-passing-year"
                         value={form.year_of_passing}
                         onChange={update("year_of_passing")}
                     />
                 </div>
 
                 <div className="field">
-                    <label>About</label>
-                    <input value={form.about} onChange={update("about")} />
+                    <label htmlFor="sdp-about">About</label>
+                    <input id="sdp-about" value={form.about} onChange={update("about")} />
                 </div>
 
                 <div className="form-actions" style={{ justifyContent: "space-between" }}>
@@ -378,8 +382,9 @@ function AttendanceSection({ studentId, attendance, onMarked }) {
                 <form onSubmit={handleSubmit}>
                     <div className="field-row">
                         <div className="field">
-                            <label>Subject ID</label>
+                            <label htmlFor="sdp-att-subject-id">Subject ID</label>
                             <input
+                                id="sdp-att-subject-id"
                                 type="number"
                                 value={form.subject_id}
                                 onChange={(e) =>
@@ -389,8 +394,9 @@ function AttendanceSection({ studentId, attendance, onMarked }) {
                             />
                         </div>
                         <div className="field">
-                            <label>Date</label>
+                            <label htmlFor="sdp-att-date">Date</label>
                             <input
+                                id="sdp-att-date"
                                 type="date"
                                 value={form.date}
                                 onChange={(e) =>
@@ -400,8 +406,9 @@ function AttendanceSection({ studentId, attendance, onMarked }) {
                         </div>
                     </div>
                     <div className="field">
-                        <label>Status</label>
+                        <label htmlFor="sdp-att-status">Status</label>
                         <select
+                            id="sdp-att-status"
                             value={form.status}
                             onChange={(e) =>
                                 setForm((f) => ({ ...f, status: e.target.value }))
@@ -508,8 +515,9 @@ function AcademicsSection({ studentId, academics, onAdded }) {
                 <form onSubmit={handleSubmit}>
                     <div className="field-row">
                         <div className="field">
-                            <label>Subject ID</label>
+                            <label htmlFor="sdp-acad-subject-id">Subject ID</label>
                             <input
+                                id="sdp-acad-subject-id"
                                 type="number"
                                 value={form.subject_id}
                                 onChange={(e) =>
@@ -519,8 +527,9 @@ function AcademicsSection({ studentId, academics, onAdded }) {
                             />
                         </div>
                         <div className="field">
-                            <label>Semester</label>
+                            <label htmlFor="sdp-acad-semester">Semester</label>
                             <input
+                                id="sdp-acad-semester"
                                 type="number"
                                 min="1"
                                 max="8"
@@ -533,8 +542,9 @@ function AcademicsSection({ studentId, academics, onAdded }) {
                     </div>
                     <div className="field-row">
                         <div className="field">
-                            <label>Marks</label>
+                            <label htmlFor="sdp-acad-marks">Marks</label>
                             <input
+                                id="sdp-acad-marks"
                                 type="number"
                                 min="0"
                                 max="100"
@@ -545,8 +555,9 @@ function AcademicsSection({ studentId, academics, onAdded }) {
                             />
                         </div>
                         <div className="field">
-                            <label>Grade</label>
+                            <label htmlFor="sdp-acad-grade">Grade</label>
                             <input
+                                id="sdp-acad-grade"
                                 value={form.grade}
                                 onChange={(e) =>
                                     setForm((f) => ({ ...f, grade: e.target.value }))

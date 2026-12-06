@@ -45,7 +45,7 @@ export default function AdminDashboard() {
             }
         }
 
-        load();
+        void load();
         return () => {
             cancelled = true;
         };
@@ -53,7 +53,7 @@ export default function AdminDashboard() {
 
     const courses = useMemo(() => {
         const set = new Set(students.map((s) => s.course).filter(Boolean));
-        return Array.from(set).sort();
+        return Array.from(set).sort((a, b) => a.localeCompare(b));
     }, [students]);
 
     const years = useMemo(() => {

@@ -56,7 +56,7 @@ export default function FacultyDashboard() {
             }
         }
 
-        loadAll();
+        void loadAll();
         return () => {
             cancelled = true;
         };
@@ -754,19 +754,19 @@ function ProfileTab({ profile, subjects, user, onSaved }) {
 
             <div className="field-row">
                 <div className="field">
-                    <label>Name</label>
-                    <input value={user?.name || ""} disabled />
+                    <label htmlFor="faculty-name">Name</label>
+                    <input id="faculty-name" value={user?.name || ""} disabled />
                 </div>
                 <div className="field">
-                    <label>Employee ID</label>
-                    <input value={profile?.employee_id || ""} disabled />
+                    <label htmlFor="faculty-employee-id">Employee ID</label>
+                    <input id="faculty-employee-id" value={profile?.employee_id || ""} disabled />
                 </div>
             </div>
 
             <div className="field-row">
                 <div className="field">
-                    <label>Email</label>
-                    <input value={user?.email || ""} disabled />
+                    <label htmlFor="faculty-email">Email</label>
+                    <input id="faculty-email" value={user?.email || ""} disabled />
                 </div>
             </div>
 
